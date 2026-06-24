@@ -1,0 +1,3 @@
+username,password,balance,role
+admin,1234,0,admin
+hadis,11228,10000.0,customer
